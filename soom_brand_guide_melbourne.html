@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>soom — A Considered Dermatology Practice · Melbourne · Brand Guidelines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,30..100&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    /* Soom Color System */
+    --soom-sage:    #9DAA94;
+    --soom-jade:    #6B8275;
+    --soom-pine:    #2F3A33;
+    --soom-mist:    #E8E4DB;
+    --soom-cotton:  #F7F4ED;
+    --soom-bone:    #FAF8F2;
+    --soom-petal:   #EDDDD0;
+    --soom-ember:   #C58D6F;
+    --soom-ink:     #1A1F1B;
+
+    --serif: "Fraunces", Georgia, serif;
+    --sans:  "Manrope", -apple-system, sans-serif;
+    --mono:  "JetBrains Mono", monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--sans);
+    background: var(--soom-bone);
+    color: var(--soom-ink);
+    line-height: 1.55;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* ─────────── Layout primitives ─────────── */
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 64px; }
+  @media (max-width: 720px) { .wrap { padding: 0 28px; } }
+
+  section { padding: 140px 0; position: relative; border-top: 1px solid rgba(47,58,51,0.08); }
+  section:first-of-type { border-top: none; }
+
+  /* ─────────── Type system ─────────── */
+  .display { font-family: var(--serif); font-weight: 300; letter-spacing: -0.02em; line-height: 0.95; font-variation-settings: "SOFT" 50, "opsz" 144; }
+  .label {
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--soom-jade);
+    font-weight: 400;
+  }
+  .eyebrow {
+    display: flex; align-items: center; gap: 14px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--soom-jade);
+    margin-bottom: 36px;
+  }
+  .eyebrow::before {
+    content: ""; width: 28px; height: 1px; background: var(--soom-jade);
+  }
+  h2 { font-family: var(--serif); font-weight: 300; font-size: clamp(48px, 6vw, 88px); letter-spacing: -0.025em; line-height: 1; font-variation-settings: "SOFT" 30; }
+  h3 { font-family: var(--serif); font-weight: 400; font-size: 22px; letter-spacing: -0.01em; margin-bottom: 14px; }
+  p  { font-size: 16px; color: rgba(26,31,27,0.78); max-width: 62ch; }
+  p.lead { font-size: 22px; line-height: 1.5; color: var(--soom-pine); font-weight: 300; max-width: 56ch; }
+
+  /* ─────────── HERO ─────────── */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--soom-cotton) 0%, var(--soom-bone) 100%);
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 48px 0 64px;
+    position: relative; overflow: hidden;
+  }
+  .hero-top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .hero-mark { font-family: var(--serif); font-size: 18px; font-style: italic; font-weight: 300; }
+  .hero-meta { font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--soom-jade); text-align: right; line-height: 1.8; }
+  .hero-center { display: grid; grid-template-columns: 1fr; place-items: center; flex: 1; padding: 80px 0; position: relative; }
+  .hero-logo { font-family: var(--serif); font-weight: 300; font-size: clamp(120px, 22vw, 280px); letter-spacing: -0.04em; line-height: 0.85; color: var(--soom-pine); font-variation-settings: "SOFT" 100, "opsz" 144; position: relative; }
+  .hero-logo .breath-o {
+    display: inline-block;
+    animation: breath 6s ease-in-out infinite;
+    transform-origin: center;
+  }
+  .hero-logo .breath-o:nth-child(2) { animation-delay: 0.4s; }
+  @keyframes breath {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.04); opacity: 0.85; }
+  }
+  .hero-sub {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--soom-jade);
+    letter-spacing: 0.4em;
+    margin-top: 36px;
+    text-transform: uppercase;
+  }
+  .hero-tagline {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 300;
+    font-size: 22px;
+    color: var(--soom-pine);
+    margin-top: 48px;
+    text-align: center;
+    letter-spacing: 0.01em;
+  }
+  .hero-bottom { display: flex; justify-content: space-between; align-items: flex-end; }
+  .hero-edition {
+    font-family: var(--serif);
+    font-size: 14px;
+    color: var(--soom-jade);
+    font-style: italic;
+  }
+  .hero-scroll {
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--soom-jade);
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    padding: 12px 0;
+  }
+
+  /* ─────────── ESSENCE ─────────── */
+  .essence-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 80px; align-items: start; }
+  @media (max-width: 900px) { .essence-grid { grid-template-columns: 1fr; gap: 40px; } }
+  .essence-pillars { margin-top: 80px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 48px; }
+  @media (max-width: 900px) { .essence-pillars { grid-template-columns: repeat(2, 1fr); gap: 32px; } }
+  .pillar { padding-top: 24px; border-top: 1px solid var(--soom-pine); }
+  .pillar-num { font-family: var(--mono); font-size: 11px; color: var(--soom-jade); margin-bottom: 18px; }
+  .pillar-name { font-family: var(--serif); font-size: 26px; font-weight: 300; margin-bottom: 12px; font-style: italic; }
+  .pillar p { font-size: 14px; line-height: 1.6; }
+
+  /* ─────────── STORY ─────────── */
+  .story {
+    background: var(--soom-mist);
+    padding: 160px 0;
+  }
+  .story-quote {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: clamp(32px, 4.5vw, 64px);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--soom-pine);
+    max-width: 22ch;
+    font-variation-settings: "SOFT" 80;
+  }
+  .story-quote em { font-style: italic; color: var(--soom-jade); }
+  .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; margin-top: 100px; }
+  @media (max-width: 900px) { .story-grid { grid-template-columns: 1fr; gap: 40px; } }
+
+  .etymology {
+    margin-top: 100px;
+    padding: 56px;
+    background: var(--soom-bone);
+    border-radius: 2px;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+  @media (max-width: 700px) { .etymology { grid-template-columns: 1fr; gap: 24px; padding: 32px; } }
+  .etymology-mark { font-family: var(--serif); font-weight: 300; font-size: 140px; line-height: 1; color: var(--soom-pine); font-variation-settings: "SOFT" 100; }
+  .etymology dt { font-family: var(--mono); font-size: 10px; color: var(--soom-jade); text-transform: uppercase; letter-spacing: 0.2em; margin-bottom: 8px; }
+  .etymology dd { font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--soom-pine); margin-bottom: 16px; line-height: 1.5; }
+
+  /* ─────────── LOGO ─────────── */
+  .logo-stage {
+    background: var(--soom-cotton);
+    padding: 100px;
+    border-radius: 4px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 24px;
+    position: relative;
+    aspect-ratio: 16/10;
+    overflow: hidden;
+  }
+  .logo-stage.dark { background: var(--soom-pine); }
+  .logo-stage.sage { background: var(--soom-sage); }
+  .logo-stage.petal { background: var(--soom-petal); }
+  .logo-stage::before, .logo-stage::after {
+    content: ""; position: absolute; background: rgba(47,58,51,0.15);
+  }
+  .logo-stage::before { left: 24px; top: 24px; right: 24px; height: 1px; }
+  .logo-stage::after { left: 24px; bottom: 24px; right: 24px; height: 1px; }
+  .logo-stage.dark::before, .logo-stage.dark::after { background: rgba(247,244,237,0.15); }
+
+  .logo-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 24px; margin-top: 56px; }
+  @media (max-width: 900px) { .logo-grid { grid-template-columns: 1fr; } }
+
+  .logo-caption { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 11px; color: var(--soom-jade); text-transform: uppercase; letter-spacing: 0.15em; margin-top: 8px; padding: 0 4px; }
+
+  .logo-rules { margin-top: 100px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  @media (max-width: 900px) { .logo-rules { grid-template-columns: 1fr; } }
+  .rule-card { background: var(--soom-cotton); padding: 40px; border-radius: 2px; }
+  .rule-card.no { background: transparent; border: 1px solid rgba(197,141,111,0.4); }
+  .rule-icon { font-family: var(--mono); font-size: 11px; color: var(--soom-jade); margin-bottom: 24px; letter-spacing: 0.2em; }
+  .rule-card.no .rule-icon { color: var(--soom-ember); }
+  .rule-card h4 { font-family: var(--serif); font-size: 20px; font-weight: 400; margin-bottom: 8px; }
+  .rule-card p { font-size: 14px; }
+
+  /* ─────────── COLOR ─────────── */
+  .color-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 64px; }
+  @media (max-width: 900px) { .color-grid { grid-template-columns: repeat(2, 1fr); } }
+  .swatch {
+    aspect-ratio: 3/4;
+    border-radius: 2px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .swatch.light { color: var(--soom-pine); }
+  .swatch.dark { color: var(--soom-cotton); }
+  .swatch-name { font-family: var(--serif); font-size: 24px; font-weight: 400; line-height: 1.1; }
+  .swatch-role { font-family: var(--mono); font-size: 9px; opacity: 0.7; margin-top: 6px; letter-spacing: 0.15em; text-transform: uppercase; }
+  .swatch-meta { font-family: var(--mono); font-size: 10px; line-height: 1.8; letter-spacing: 0.05em; }
+  .swatch-num { font-family: var(--mono); font-size: 10px; opacity: 0.6; letter-spacing: 0.2em; }
+
+  .color-ratios {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  @media (max-width: 900px) { .color-ratios { grid-template-columns: 1fr; } }
+  .ratio-bar { display: flex; height: 64px; border-radius: 2px; overflow: hidden; margin-bottom: 24px; }
+  .ratio-bar > div { display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; }
+
+  /* ─────────── TYPE ─────────── */
+  .type-specimen { padding: 80px 0; border-top: 1px solid rgba(47,58,51,0.08); }
+  .type-specimen:first-of-type { border-top: none; padding-top: 32px; }
+  .type-meta {
+    display: grid; grid-template-columns: 240px 1fr; gap: 48px; align-items: start;
+  }
+  @media (max-width: 900px) { .type-meta { grid-template-columns: 1fr; } }
+  .type-info .label { display: block; margin-bottom: 16px; }
+  .type-info h3 { font-family: var(--serif); font-size: 32px; font-weight: 300; font-style: italic; }
+  .type-info .role { font-family: var(--mono); font-size: 11px; color: var(--soom-jade); margin-top: 8px; letter-spacing: 0.15em; text-transform: uppercase; }
+  .type-info p { font-size: 13px; margin-top: 16px; }
+
+  .specimen-display { font-family: var(--serif); font-size: clamp(80px, 12vw, 180px); font-weight: 300; line-height: 0.9; letter-spacing: -0.04em; color: var(--soom-pine); font-variation-settings: "SOFT" 80, "opsz" 144; }
+  .specimen-display em { font-style: italic; color: var(--soom-jade); }
+  .specimen-body { font-size: 18px; line-height: 1.7; max-width: 60ch; color: var(--soom-pine); }
+
+  .scale-table { margin-top: 32px; font-family: var(--mono); font-size: 11px; color: var(--soom-jade); letter-spacing: 0.05em; line-height: 2.2; }
+  .scale-table span:first-child { display: inline-block; width: 80px; }
+
+  /* ─────────── VOICE ─────────── */
+  .voice {
+    background: var(--soom-pine);
+    color: var(--soom-cotton);
+    padding: 160px 0;
+  }
+  .voice .eyebrow { color: var(--soom-petal); }
+  .voice .eyebrow::before { background: var(--soom-petal); }
+  .voice h2 { color: var(--soom-cotton); }
+  .voice p { color: rgba(247,244,237,0.7); }
+  .voice .lead { color: var(--soom-cotton); }
+
+  .voice-pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin-top: 80px; background: rgba(247,244,237,0.12); border: 1px solid rgba(247,244,237,0.12); }
+  @media (max-width: 700px) { .voice-pairs { grid-template-columns: 1fr; } }
+  .voice-cell { padding: 36px; background: var(--soom-pine); }
+  .voice-cell.yes { border-left: 2px solid var(--soom-sage); }
+  .voice-cell.no { border-left: 2px solid var(--soom-ember); opacity: 0.85; }
+  .voice-cell .label { color: var(--soom-petal); margin-bottom: 16px; display: block; }
+  .voice-cell.no .label { color: var(--soom-ember); }
+  .voice-cell q {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1.4;
+    font-style: italic;
+    color: var(--soom-cotton);
+    quotes: "“" "”";
+  }
+  .voice-cell.no q { color: rgba(247,244,237,0.55); text-decoration: line-through; text-decoration-color: rgba(197,141,111,0.5); }
+
+  .voice-vocab {
+    margin-top: 100px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+  }
+  @media (max-width: 700px) { .voice-vocab { grid-template-columns: 1fr; gap: 40px; } }
+  .vocab-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+  .vocab-list span {
+    font-family: var(--serif); font-style: italic; font-size: 18px;
+    padding: 6px 16px; border: 1px solid rgba(247,244,237,0.25); border-radius: 100px;
+    color: var(--soom-cotton);
+  }
+  .vocab-list.no span { border-color: rgba(197,141,111,0.4); color: rgba(247,244,237,0.5); text-decoration: line-through; }
+
+  /* ─────────── APPLICATIONS ─────────── */
+  .apps-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: end; margin-bottom: 100px; }
+  @media (max-width: 900px) { .apps-intro { grid-template-columns: 1fr; gap: 24px; } }
+
+  /* Business card */
+  .bc-stage {
+    background: linear-gradient(135deg, var(--soom-mist) 0%, var(--soom-cotton) 100%);
+    padding: 100px 60px;
+    display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;
+    border-radius: 2px;
+  }
+  .bcard {
+    width: 360px; height: 220px;
+    background: var(--soom-bone);
+    border-radius: 4px;
+    box-shadow: 0 30px 60px -20px rgba(47,58,51,0.18), 0 12px 24px -8px rgba(47,58,51,0.08);
+    padding: 28px;
+    position: relative;
+    transform: rotate(-2deg);
+    transition: transform 0.6s cubic-bezier(.2,.8,.2,1);
+  }
+  .bcard:hover { transform: rotate(0) translateY(-4px); }
+  .bcard-back {
+    background: var(--soom-pine);
+    color: var(--soom-cotton);
+    transform: rotate(2deg);
+    display: grid; place-items: center;
+  }
+  .bcard-front-logo { font-family: var(--serif); font-size: 36px; font-weight: 300; color: var(--soom-pine); letter-spacing: -0.03em; font-variation-settings: "SOFT" 100; }
+  .bcard-front-sub { font-family: var(--mono); font-size: 9px; color: var(--soom-jade); letter-spacing: 0.3em; margin-top: 4px; text-transform: uppercase; }
+  .bcard-info { position: absolute; bottom: 28px; left: 28px; right: 28px; display: flex; justify-content: space-between; align-items: end; }
+  .bcard-name { font-family: var(--serif); font-size: 14px; font-weight: 400; color: var(--soom-pine); }
+  .bcard-role { font-family: var(--mono); font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--soom-jade); margin-top: 2px; }
+  .bcard-contact { font-family: var(--mono); font-size: 9px; line-height: 1.7; color: var(--soom-jade); text-align: right; letter-spacing: 0.05em; }
+  .bcard-back-mark { font-family: var(--serif); font-size: 80px; font-weight: 300; color: var(--soom-cotton); font-variation-settings: "SOFT" 100; opacity: 0.18; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); letter-spacing: -0.04em; }
+  .bcard-back-content { text-align: center; position: relative; z-index: 2; padding: 20px; }
+  .bcard-back-tag { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--soom-petal); line-height: 1.4; }
+  .bcard-back-meta { font-family: var(--mono); font-size: 9px; color: rgba(247,244,237,0.5); letter-spacing: 0.3em; margin-top: 14px; text-transform: uppercase; }
+
+  /* Signage */
+  .sign-stage {
+    background: linear-gradient(180deg, #b8b3a8 0%, #a09a8e 100%);
+    padding: 80px 40px;
+    border-radius: 2px;
+    display: grid; place-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .sign-stage::before {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 60%;
+    background: linear-gradient(180deg, transparent 0%, rgba(47,58,51,0.08) 100%);
+  }
+  .storefront {
+    width: 100%; max-width: 700px;
+    background: var(--soom-bone);
+    padding: 60px 80px;
+    border-radius: 2px;
+    box-shadow: 0 40px 80px -20px rgba(0,0,0,0.25);
+    text-align: center;
+    position: relative; z-index: 2;
+  }
+  .storefront-logo { font-family: var(--serif); font-size: 96px; font-weight: 300; line-height: 1; letter-spacing: -0.03em; color: var(--soom-pine); font-variation-settings: "SOFT" 100; }
+  .storefront-sub { font-family: var(--mono); font-size: 11px; color: var(--soom-jade); letter-spacing: 0.5em; margin-top: 20px; text-transform: uppercase; padding-left: 0.5em; }
+  .storefront-divider { width: 40px; height: 1px; background: var(--soom-jade); margin: 32px auto; }
+  .storefront-tag { font-family: var(--serif); font-style: italic; font-size: 14px; color: var(--soom-pine); }
+  .storefront-address { font-family: var(--mono); font-size: 9px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--soom-jade); margin-top: 24px; }
+
+  .signage-types { margin-top: 32px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 700px) { .signage-types { grid-template-columns: 1fr; } }
+  .sign-mini {
+    aspect-ratio: 4/3;
+    display: grid; place-items: center;
+    border-radius: 2px;
+    text-align: center;
+    padding: 16px;
+  }
+  .sign-mini.window { background: var(--soom-mist); border: 1px solid rgba(47,58,51,0.1); }
+  .sign-mini.brass { background: var(--soom-bone); border: 1px solid rgba(47,58,51,0.1); }
+  .sign-mini.awning { background: var(--soom-sage); color: var(--soom-cotton); }
+  .sign-mini-logo { font-family: var(--serif); font-size: 36px; font-weight: 300; font-variation-settings: "SOFT" 100; letter-spacing: -0.02em; line-height: 1; }
+  .sign-mini-label { font-family: var(--mono); font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; margin-top: 12px; opacity: 0.6; }
+  .brass-plate {
+    background: linear-gradient(135deg, #c4a778, #9d8458);
+    color: var(--soom-pine);
+    padding: 14px 24px;
+    border-radius: 2px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -1px 0 rgba(0,0,0,0.15);
+    display: inline-block;
+  }
+  .brass-plate .sign-mini-logo { font-size: 26px; }
+
+  /* Stationery */
+  .stat-stage {
+    background: var(--soom-petal);
+    padding: 80px 60px;
+    border-radius: 2px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+  @media (max-width: 800px) { .stat-stage { grid-template-columns: 1fr; } }
+  .letterhead {
+    background: var(--soom-bone);
+    aspect-ratio: 1/1.414; /* A4 */
+    padding: 56px 48px;
+    box-shadow: 0 40px 80px -20px rgba(47,58,51,0.2), 0 16px 32px -8px rgba(47,58,51,0.1);
+    border-radius: 2px;
+    display: flex; flex-direction: column;
+  }
+  .letterhead-top { display: flex; justify-content: space-between; align-items: start; }
+  .letterhead-logo { font-family: var(--serif); font-size: 36px; font-weight: 300; letter-spacing: -0.03em; color: var(--soom-pine); font-variation-settings: "SOFT" 100; line-height: 0.9; }
+  .letterhead-logo-sub { font-family: var(--mono); font-size: 8px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--soom-jade); margin-top: 4px; }
+  .letterhead-meta { text-align: right; font-family: var(--mono); font-size: 8px; letter-spacing: 0.15em; line-height: 1.8; color: var(--soom-jade); text-transform: uppercase; }
+  .letterhead-body {
+    margin-top: 80px;
+    flex: 1;
+    font-family: var(--serif);
+    font-size: 11px;
+    line-height: 1.8;
+    color: var(--soom-pine);
+  }
+  .letterhead-body p { font-size: 11px; margin-bottom: 12px; max-width: none; color: var(--soom-pine); }
+  .letterhead-body em { font-style: italic; }
+  .letterhead-foot { font-family: var(--mono); font-size: 8px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--soom-jade); display: flex; justify-content: space-between; margin-top: 32px; padding-top: 16px; border-top: 1px solid rgba(47,58,51,0.1); }
+
+  /* Appointment card */
+  .appt-card {
+    background: var(--soom-pine);
+    color: var(--soom-cotton);
+    aspect-ratio: 1/1.414;
+    padding: 56px 48px;
+    box-shadow: 0 40px 80px -20px rgba(47,58,51,0.3), 0 16px 32px -8px rgba(47,58,51,0.15);
+    border-radius: 2px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .appt-card::after {
+    content: "soom"; font-family: var(--serif); font-size: 200px; font-weight: 300;
+    color: rgba(247,244,237,0.04); letter-spacing: -0.04em;
+    position: absolute; bottom: -40px; right: -20px;
+    font-variation-settings: "SOFT" 100;
+  }
+  .appt-eyebrow { font-family: var(--mono); font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--soom-petal); }
+  .appt-title { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 32px; line-height: 1.1; color: var(--soom-cotton); margin-top: 16px; position: relative; z-index: 2; }
+  .appt-divider { width: 40px; height: 1px; background: var(--soom-petal); margin: 24px 0; }
+  .appt-row { display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid rgba(247,244,237,0.12); font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(247,244,237,0.7); position: relative; z-index: 2; }
+  .appt-row strong { color: var(--soom-cotton); font-weight: 400; }
+  .appt-foot { font-family: var(--serif); font-style: italic; font-size: 13px; color: var(--soom-petal); margin-top: 24px; line-height: 1.5; position: relative; z-index: 2; }
+
+  /* Treatment menu */
+  .menu-stage {
+    background: var(--soom-cotton);
+    padding: 80px 60px;
+    border-radius: 2px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+  @media (max-width: 800px) { .menu-stage { grid-template-columns: 1fr; } }
+  .menu-page {
+    background: var(--soom-bone);
+    aspect-ratio: 1/1.414;
+    padding: 56px 48px;
+    box-shadow: 0 40px 80px -20px rgba(47,58,51,0.2);
+    border-radius: 2px;
+  }
+  .menu-cover { display: flex; flex-direction: column; justify-content: space-between; }
+  .menu-cover-logo { font-family: var(--serif); font-size: 80px; font-weight: 300; letter-spacing: -0.04em; color: var(--soom-pine); font-variation-settings: "SOFT" 100; line-height: 0.9; }
+  .menu-cover-sub { font-family: var(--mono); font-size: 9px; letter-spacing: 0.4em; text-transform: uppercase; color: var(--soom-jade); margin-top: 12px; }
+  .menu-cover-title { font-family: var(--serif); font-style: italic; font-size: 28px; line-height: 1.2; color: var(--soom-pine); }
+  .menu-cover-meta { font-family: var(--mono); font-size: 8px; letter-spacing: 0.2em; color: var(--soom-jade); text-transform: uppercase; line-height: 1.8; }
+
+  .menu-list h6 { font-family: var(--mono); font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--soom-jade); margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--soom-jade); }
+  .menu-list h6:not(:first-child) { margin-top: 28px; }
+  .menu-item { display: flex; justify-content: space-between; align-items: baseline; padding: 8px 0; gap: 16px; }
+  .menu-item-name { font-family: var(--serif); font-size: 14px; font-weight: 400; color: var(--soom-pine); }
+  .menu-item-name em { display: block; font-family: var(--sans); font-size: 10px; font-weight: 300; font-style: normal; color: var(--soom-jade); margin-top: 2px; line-height: 1.4; }
+  .menu-item-dots { flex: 1; border-bottom: 1px dotted rgba(47,58,51,0.2); margin: 0 8px; transform: translateY(-3px); }
+  .menu-item-price { font-family: var(--mono); font-size: 10px; letter-spacing: 0.05em; color: var(--soom-pine); white-space: nowrap; }
+
+  /* Website */
+  .web-stage {
+    background: #c8c2b6;
+    padding: 60px 40px;
+    border-radius: 2px;
+  }
+  .browser {
+    background: var(--soom-bone);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px -15px rgba(0,0,0,0.25);
+  }
+  .browser-bar { display: flex; align-items: center; gap: 6px; padding: 12px 16px; background: #ece8df; border-bottom: 1px solid rgba(47,58,51,0.06); }
+  .browser-bar .dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(47,58,51,0.15); }
+  .browser-url { flex: 1; background: var(--soom-bone); border-radius: 4px; padding: 4px 12px; font-family: var(--mono); font-size: 10px; color: var(--soom-jade); margin-left: 12px; }
+
+  .web-nav { display: flex; justify-content: space-between; align-items: center; padding: 28px 48px; border-bottom: 1px solid rgba(47,58,51,0.06); }
+  .web-nav-logo { font-family: var(--serif); font-size: 28px; font-weight: 300; letter-spacing: -0.03em; font-variation-settings: "SOFT" 100; }
+  .web-nav-links { display: flex; gap: 32px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--soom-pine); }
+  .web-nav-links a { color: inherit; text-decoration: none; opacity: 0.7; }
+  .web-nav-cta {
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+    background: var(--soom-pine); color: var(--soom-cotton); padding: 12px 20px; border-radius: 100px;
+  }
+
+  .web-hero { display: grid; grid-template-columns: 1.2fr 1fr; min-height: 480px; }
+  @media (max-width: 700px) { .web-hero { grid-template-columns: 1fr; } }
+  .web-hero-content { padding: 80px 64px; display: flex; flex-direction: column; justify-content: center; }
+  .web-hero-eyebrow { font-family: var(--mono); font-size: 10px; letter-spacing: 0.25em; color: var(--soom-jade); text-transform: uppercase; margin-bottom: 24px; }
+  .web-hero-title { font-family: var(--serif); font-size: clamp(36px, 5vw, 64px); font-weight: 300; line-height: 1.05; letter-spacing: -0.025em; color: var(--soom-pine); font-variation-settings: "SOFT" 80; }
+  .web-hero-title em { font-style: italic; color: var(--soom-jade); }
+  .web-hero-sub { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--soom-pine); margin-top: 24px; max-width: 36ch; }
+  .web-hero-cta {
+    margin-top: 40px;
+    display: inline-flex; gap: 12px; align-items: center;
+    font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--soom-pine); width: fit-content;
+    padding-bottom: 6px; border-bottom: 1px solid var(--soom-pine);
+  }
+  .web-hero-image {
+    background: linear-gradient(135deg, var(--soom-petal) 0%, var(--soom-mist) 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .web-hero-image::after {
+    content: ""; position: absolute; width: 280px; height: 280px;
+    border-radius: 50%; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    background: radial-gradient(circle, var(--soom-sage) 0%, transparent 70%);
+    opacity: 0.5;
+  }
+
+  .web-features { padding: 60px 48px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; border-top: 1px solid rgba(47,58,51,0.06); }
+  @media (max-width: 700px) { .web-features { grid-template-columns: 1fr 1fr; gap: 24px; } }
+  .web-feature h5 { font-family: var(--serif); font-size: 18px; font-weight: 400; margin-bottom: 6px; font-style: italic; }
+  .web-feature .label { display: block; margin-bottom: 14px; }
+  .web-feature p { font-size: 13px; line-height: 1.6; }
+
+  .web-sections-grid {
+    margin-top: 24px;
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+  }
+  @media (max-width: 700px) { .web-sections-grid { grid-template-columns: repeat(2, 1fr); } }
+  .web-sec-pill {
+    padding: 16px;
+    background: var(--soom-cotton);
+    border-radius: 2px;
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--soom-jade);
+    text-align: center;
+  }
+
+  /* Social */
+  .social-stage {
+    background: linear-gradient(135deg, var(--soom-mist) 0%, var(--soom-cotton) 100%);
+    padding: 80px 40px;
+    border-radius: 2px;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  }
+  @media (max-width: 700px) { .social-stage { grid-template-columns: 1fr; } }
+  .post {
+    aspect-ratio: 1;
+    border-radius: 2px;
+    padding: 40px;
+    display: flex; flex-direction: column;
+    position: relative;
+    overflow: hidden;
+  }
+  .post-1 { background: var(--soom-pine); color: var(--soom-cotton); justify-content: space-between; }
+  .post-2 { background: var(--soom-petal); color: var(--soom-pine); justify-content: center; align-items: center; text-align: center; }
+  .post-3 { background: var(--soom-sage); color: var(--soom-cotton); justify-content: space-between; }
+  .post-eyebrow { font-family: var(--mono); font-size: 9px; letter-spacing: 0.25em; text-transform: uppercase; opacity: 0.7; }
+  .post-headline { font-family: var(--serif); font-size: 30px; font-weight: 300; line-height: 1.1; letter-spacing: -0.02em; font-variation-settings: "SOFT" 80; }
+  .post-headline em { font-style: italic; }
+  .post-mark { font-family: var(--serif); font-size: 14px; font-weight: 300; }
+  .post-2 .post-mark-large { font-family: var(--serif); font-size: 80px; font-weight: 300; line-height: 1; letter-spacing: -0.04em; font-variation-settings: "SOFT" 100; }
+  .post-2 .post-tag { font-family: var(--serif); font-style: italic; font-size: 14px; margin-top: 16px; }
+
+  /* ─────────── Photography ─────────── */
+  .photo-grid { margin-top: 64px; display: grid; grid-template-columns: 1.5fr 1fr 1fr; grid-template-rows: 200px 200px; gap: 16px; }
+  @media (max-width: 900px) { .photo-grid { grid-template-columns: 1fr 1fr; } }
+  .photo {
+    border-radius: 2px;
+    display: grid; place-items: center;
+    position: relative;
+    overflow: hidden;
+    color: var(--soom-cotton);
+  }
+  .photo:nth-child(1) { grid-row: 1 / 3; background: linear-gradient(135deg, var(--soom-jade), var(--soom-sage)); }
+  .photo:nth-child(2) { background: linear-gradient(135deg, var(--soom-petal), var(--soom-ember)); color: var(--soom-pine); }
+  .photo:nth-child(3) { background: linear-gradient(135deg, var(--soom-mist), var(--soom-cotton)); color: var(--soom-pine); }
+  .photo:nth-child(4) { background: linear-gradient(135deg, var(--soom-pine), #4a574c); }
+  .photo:nth-child(5) { background: linear-gradient(135deg, #c4baa9, var(--soom-mist)); color: var(--soom-pine); }
+  .photo-caption { font-family: var(--serif); font-style: italic; font-size: 14px; padding: 20px; text-align: center; line-height: 1.4; }
+
+  .photo-principles { margin-top: 56px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  @media (max-width: 900px) { .photo-principles { grid-template-columns: repeat(2, 1fr); } }
+  .photo-principle { padding-top: 20px; border-top: 1px solid rgba(47,58,51,0.15); }
+  .photo-principle .label { display: block; margin-bottom: 12px; }
+  .photo-principle h5 { font-family: var(--serif); font-size: 18px; font-weight: 400; font-style: italic; margin-bottom: 8px; }
+  .photo-principle p { font-size: 13px; }
+
+  /* ─────────── Footer ─────────── */
+  footer {
+    background: var(--soom-pine);
+    color: var(--soom-cotton);
+    padding: 100px 0 60px;
+  }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 64px; }
+  @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
+  .footer-mark { font-family: var(--serif); font-size: 96px; font-weight: 300; letter-spacing: -0.04em; line-height: 0.85; font-variation-settings: "SOFT" 100; }
+  .footer-mark span { color: var(--soom-petal); }
+  footer h6 { font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--soom-petal); margin-bottom: 20px; }
+  footer ul { list-style: none; font-family: var(--serif); font-size: 14px; line-height: 2; font-style: italic; }
+  footer ul li { color: rgba(247,244,237,0.7); }
+  .footer-bottom { margin-top: 80px; padding-top: 32px; border-top: 1px solid rgba(247,244,237,0.12); display: flex; justify-content: space-between; font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(247,244,237,0.5); }
+
+  /* TOC */
+  .toc {
+    position: fixed; right: 40px; top: 50%; transform: translateY(-50%); z-index: 50;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  @media (max-width: 1100px) { .toc { display: none; } }
+  .toc a {
+    width: 24px; height: 1px; background: var(--soom-pine); opacity: 0.25;
+    transition: all 0.3s; display: block;
+  }
+  .toc a:hover { opacity: 1; width: 40px; background: var(--soom-jade); }
+
+  .section-num {
+    position: absolute; top: 80px; right: 64px;
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.3em; color: var(--soom-jade); text-transform: uppercase;
+  }
+  @media (max-width: 720px) { .section-num { right: 28px; top: 40px; } }
+</style>
+</head>
+<body>
+
+<nav class="toc">
+  <a href="#cover" title="Cover"></a>
+  <a href="#essence" title="Essence"></a>
+  <a href="#story" title="Story"></a>
+  <a href="#logo" title="Logo"></a>
+  <a href="#color" title="Color"></a>
+  <a href="#type" title="Typography"></a>
+  <a href="#voice" title="Voice"></a>
+  <a href="#photo" title="Photography"></a>
+  <a href="#applications" title="Applications"></a>
+</nav>
+
+<!-- ═══════════════ COVER ═══════════════ -->
+<section class="hero" id="cover" style="border-top:none">
+  <div class="wrap hero-top">
+    <div class="hero-mark">soom · <em style="font-style:italic">a brand book</em></div>
+    <div class="hero-meta">
+      Edition 01 / Spring 2026<br/>
+      Dermatology · Melbourne
+    </div>
+  </div>
+
+  <div class="hero-center wrap">
+    <div class="hero-logo">s<span class="breath-o">o</span><span class="breath-o">o</span>m</div>
+    <div class="hero-sub">A&nbsp;&nbsp;C O N S I D E R E D&nbsp;&nbsp;D E R M A T O L O G Y&nbsp;&nbsp;P R A C T I C E</div>
+    <div class="hero-tagline">— the pause your skin asks for —</div>
+  </div>
+
+  <div class="wrap hero-bottom">
+    <div class="hero-edition">
+      Brand identity guidelines<br/>
+      <span style="opacity:0.5; font-style:normal; font-family: var(--mono); font-size:11px; letter-spacing:0.15em">VOLUME I · COMPLETE</span>
+    </div>
+    <div class="hero-scroll">scroll · slowly</div>
+  </div>
+</section>
+
+<!-- ═══════════════ ESSENCE ═══════════════ -->
+<section id="essence">
+  <div class="section-num">01 / Essence</div>
+  <div class="wrap">
+    <div class="essence-grid">
+      <div>
+        <div class="eyebrow">Brand essence</div>
+        <h2>Soom is the <em style="font-style:italic; color:var(--soom-jade)">pause</em><br/>your skin asks for.</h2>
+      </div>
+      <div>
+        <p class="lead">
+          Soom is a Melbourne dermatology practice built around a single, quiet idea: that good skin care is less about adding more, and more about removing what doesn't belong. We are a clinic, not a counter — but the room should feel like neither.
+        </p>
+        <p style="margin-top:32px">
+          Every consultation, treatment plan, and surface in our world is designed to slow the moment down. Less performance, more presence. Less promise, more practice. Evidence-based dermatology, delivered without urgency, in a room that knows how to be still.
+        </p>
+      </div>
+    </div>
+
+    <div class="essence-pillars">
+      <div class="pillar">
+        <div class="pillar-num">01</div>
+        <div class="pillar-name">Quiet</div>
+        <p>We design for stillness — in the waiting room, the consult room, and the page. Whitespace is a clinical feature.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">02</div>
+        <div class="pillar-name">Honest</div>
+        <p>Plain ingredients, plain language, plain pricing. We name what's in, what it does, and what it costs — before you ask.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">03</div>
+        <div class="pillar-name">Rigorous</div>
+        <p>Fellowship-trained. Evidence-led. We treat the skin like the organ it is, not a surface to be polished.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">04</div>
+        <div class="pillar-name">Tender</div>
+        <p>Skin is not a problem to solve. It is a person to listen to. Consults run long because they should.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ STORY ═══════════════ -->
+<section id="story" class="story">
+  <div class="section-num">02 / Story</div>
+  <div class="wrap">
+    <div class="eyebrow">The brand story</div>
+    <div class="story-quote">
+      Skin, like us, needs <em>somewhere to breathe.</em>
+    </div>
+
+    <div class="story-grid">
+      <div>
+        <h3 style="font-style:italic">A clinic, on Gertrude Street</h3>
+        <p>Soom opened on a quiet Tuesday in autumn, in a converted terrace on Gertrude Street, Fitzroy. The brief, written on the back of a coffee receipt, was four words long: <em style="font-style:italic">a clinic that breathes</em>. No fluorescent lights. No wait that feels like punishment. No language that asks you to fix yourself.</p>
+        <p style="margin-top:16px">Melbourne's sun is honest about its work. Australian skin asks more of dermatology than most. We wanted a practice that could meet that seriousness with calm — fellowship rigour without the cold counter, considered design without the cosmetic gloss.</p>
+      </div>
+      <div>
+        <h3 style="font-style:italic">A practice, not a promise</h3>
+        <p>Soom is built on long consultations, plain plans, and one quiet invitation: come here, breathe here, return here. Medical dermatology — eczema, acne, psoriasis, skin checks — sits beside considered cosmetic care and laser. No pressure to add. No urgency to upgrade.</p>
+        <p style="margin-top:16px">Our work is to design the space — the room, the language, the plan, the follow-through — and your work is simply to arrive. The rest, your skin already knows how to do.</p>
+      </div>
+    </div>
+
+    <!-- Etymology -->
+    <div class="etymology">
+      <div class="etymology-mark">soom.</div>
+      <dl>
+        <dt>— ETYMOLOGY · NAME</dt>
+        <dd>Soom (n.) — from the Korean <em style="font-style:italic">숨</em>, meaning <em style="font-style:italic">breath</em>. To inhale; to rest; to begin again. We chose it because skin, like us, lives by this verb.</dd>
+        <dt>— PRONUNCIATION</dt>
+        <dd>/suːm/ — like <em style="font-style:italic">room</em>, with an s. One soft syllable.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ LOGO ═══════════════ -->
+<section id="logo">
+  <div class="section-num">03 / Logo</div>
+  <div class="wrap">
+    <div class="eyebrow">The mark</div>
+    <h2>One word.<br/>Two breaths.</h2>
+    <p class="lead" style="margin-top:32px">
+      The Soom wordmark is set in Fraunces, a contemporary serif with optical-size variation. The two centred <em style="font-style:italic">o</em>'s are shaped like rested lungs — a quiet visual rhythm of inhale and exhale. The mark is always set lowercase. Always.
+    </p>
+
+    <div class="logo-grid">
+      <div>
+        <div class="logo-stage">
+          <div style="font-family:var(--serif); font-size: clamp(80px, 14vw, 180px); font-weight:300; letter-spacing:-0.04em; color:var(--soom-pine); font-variation-settings:'SOFT' 100, 'opsz' 144; line-height:0.9">soom</div>
+        </div>
+        <div class="logo-caption">
+          <span>Primary wordmark</span>
+          <span>Light surface · 100%</span>
+        </div>
+      </div>
+      <div>
+        <div class="logo-stage dark">
+          <div style="font-family:var(--serif); font-size:90px; font-weight:300; letter-spacing:-0.04em; color:var(--soom-cotton); font-variation-settings:'SOFT' 100, 'opsz' 144">soom</div>
+        </div>
+        <div class="logo-caption">
+          <span>Reverse</span>
+          <span>Dark · pine</span>
+        </div>
+      </div>
+      <div>
+        <div class="logo-stage" style="background:var(--soom-petal)">
+          <div style="font-family:var(--serif); font-size:90px; font-weight:300; letter-spacing:-0.04em; color:var(--soom-pine); font-variation-settings:'SOFT' 100, 'opsz' 144">soom</div>
+        </div>
+        <div class="logo-caption">
+          <span>Petal surface</span>
+          <span>Soft application</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lockup variations -->
+    <div style="margin-top:64px; display:grid; grid-template-columns: 1fr 1fr; gap:24px">
+      <div>
+        <div class="logo-stage" style="aspect-ratio:21/9; padding:80px">
+          <div style="text-align:center">
+            <div style="font-family:var(--serif); font-size:88px; font-weight:300; letter-spacing:-0.04em; color:var(--soom-pine); font-variation-settings:'SOFT' 100; line-height:1">soom</div>
+            <div style="font-family:var(--mono); font-size:11px; letter-spacing:0.5em; color:var(--soom-jade); margin-top:14px; text-transform:uppercase">DERMATOLOGY · MELBOURNE</div>
+          </div>
+        </div>
+        <div class="logo-caption">
+          <span>Practice lockup</span>
+          <span>Storefront / official use</span>
+        </div>
+      </div>
+      <div>
+        <div class="logo-stage" style="aspect-ratio:21/9; padding:80px">
+          <div style="text-align:center">
+            <div style="font-family:var(--serif); font-size:64px; font-weight:300; letter-spacing:-0.03em; color:var(--soom-pine); font-variation-settings:'SOFT' 100; line-height:1">soom</div>
+            <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.5em; color:var(--soom-jade); margin-top:14px; text-transform:uppercase">EST. FITZROY · MMXXVI</div>
+          </div>
+        </div>
+        <div class="logo-caption">
+          <span>Stamp lockup</span>
+          <span>Stationery / print collateral</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rules -->
+    <div class="logo-rules">
+      <div class="rule-card">
+        <div class="rule-icon">— 01 / DO</div>
+        <h4>Generous clear space</h4>
+        <p>Always allow whitespace equal to the height of the 'o' on every side. Soom needs room to breathe.</p>
+      </div>
+      <div class="rule-card">
+        <div class="rule-icon">— 02 / DO</div>
+        <h4>Use the soft variant</h4>
+        <p>Always set Fraunces with SOFT 80–100 and optical size 144. The terminals must feel rounded, never sharp.</p>
+      </div>
+      <div class="rule-card no">
+        <div class="rule-icon">— 03 / DON'T</div>
+        <h4>Never bold, never tilt</h4>
+        <p>No bold weights, no italics, no stretching, no shadows, no gradients. The mark holds itself with quietness alone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ COLOR ═══════════════ -->
+<section id="color">
+  <div class="section-num">04 / Color</div>
+  <div class="wrap">
+    <div class="eyebrow">The palette</div>
+    <h2>A palette of <em style="font-style:italic; color:var(--soom-jade)">morning</em>.</h2>
+    <p class="lead" style="margin-top:32px">
+      Soom's palette is drawn from the hour just after sunrise — sage walls, warm linen, a flush of dawn light, the deep green of forest moss. Eight colours, each given its place. None loud, none cold.
+    </p>
+
+    <div class="color-grid">
+      <div class="swatch dark" style="background:var(--soom-sage)">
+        <div>
+          <div class="swatch-num">— 01</div>
+        </div>
+        <div>
+          <div class="swatch-name">Soom Sage</div>
+          <div class="swatch-role">Primary brand</div>
+          <div class="swatch-meta" style="margin-top:20px">
+            HEX #9DAA94<br/>
+            RGB 157·170·148<br/>
+            CMYK 38·22·40·5<br/>
+            PMS 5635 C
+          </div>
+        </div>
+      </div>
+      <div class="swatch dark" style="background:var(--soom-pine)">
+        <div><div class="swatch-num">— 02</div></div>
+        <div>
+          <div class="swatch-name">Forest Pine</div>
+          <div class="swatch-role">Deep / grounding</div>
+          <div class="swatch-meta" style="margin-top:20px">
+            HEX #2F3A33<br/>
+            RGB 47·58·51<br/>
+            CMYK 70·50·65·55<br/>
+            PMS 5535 C
+          </div>
+        </div>
+      </div>
+      <div class="swatch light" style="background:var(--soom-petal)">
+        <div><div class="swatch-num">— 03</div></div>
+        <div>
+          <div class="swatch-name">Dawn Petal</div>
+          <div class="swatch-role">Warm accent</div>
+          <div class="swatch-meta" style="margin-top:20px">
+            HEX #EDDDD0<br/>
+            RGB 237·221·208<br/>
+            CMYK 4·11·17·1<br/>
+            PMS 7506 C
+          </div>
+        </div>
+      </div>
+      <div class="swatch dark" style="background:var(--soom-ember)">
+        <div><div class="swatch-num">— 04</div></div>
+        <div>
+          <div class="swatch-name">Clay Ember</div>
+          <div class="swatch-role">Highlight only</div>
+          <div class="swatch-meta" style="margin-top:20px">
+            HEX #C58D6F<br/>
+            RGB 197·141·111<br/>
+            CMYK 17·48·56·3<br/>
+            PMS 7522 C
+          </div>
+        </div>
+      </div>
+      <div class="swatch light" style="background:var(--soom-mist); border:1px solid rgba(47,58,51,0.06)">
+        <div><div class="swatch-num">— 05</div></div>
+        <div>
+          <div class="swatch-name">Morning Mist</div>
+          <div class="swatch-role">Neutral surface</div>
+          <div class="swatch-meta" style="margin-top:20px">
+            HEX #E8E4DB<br/>
+            RGB 232·228·219<br/>
+            CMYK 6·6·12·0<br/>
+            PMS Warm Gray 1
+          </div>
+        </div>
+      </div>
+      <div class="swatch light" style="background:var(--soom-cotton); border:1px solid rgba(47,58,51,0.06)">
+        <div><div class="swatch-num">— 06</div></div>
+        <div>
+          <div class="swatch-name">Cotton</div>
+          <div class="swatch-role">Paper / page</div>
+          <div class="swatch-meta" style="margin-top:20px">
+            HEX #F7F4ED<br/>
+            RGB 247·244·237<br/>
+            CMYK 2·2·6·0<br/>
+            PMS 9163 C
+          </div>
+        </div>
+      </div>
+      <div class="swatch dark" style="background:var(--soom-jade)">
+        <div><div class="swatch-num">— 07</div></div>
+        <div>
+          <div class="swatch-name">Jade</div>
+          <div class="swatch-role">Secondary support</div>
+          <div class="swatch-meta" style="margin-top:20px">
+            HEX #6B8275<br/>
+            RGB 107·130·117<br/>
+            CMYK 56·30·52·15<br/>
+            PMS 5615 C
+          </div>
+        </div>
+      </div>
+      <div class="swatch dark" style="background:var(--soom-ink)">
+        <div><div class="swatch-num">— 08</div></div>
+        <div>
+          <div class="swatch-name">Soom Ink</div>
+          <div class="swatch-role">Body type</div>
+          <div class="swatch-meta" style="margin-top:20px">
+            HEX #1A1F1B<br/>
+            RGB 26·31·27<br/>
+            CMYK 75·60·70·85<br/>
+            Use for body type
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ratio guidance -->
+    <div class="color-ratios">
+      <div>
+        <div class="label">— Brand color ratio</div>
+        <h3 style="font-family:var(--serif); font-size:32px; font-weight:300; font-style:italic; margin-top:16px; margin-bottom:24px">60 / 30 / 8 / 2</h3>
+        <p>Always lead with neutrals. Sage and pine ground the composition. Petal and ember appear sparingly — like a single bloom in a vase.</p>
+
+        <div class="ratio-bar" style="margin-top:32px">
+          <div style="background:var(--soom-cotton); color:var(--soom-pine); flex:60">60% · COTTON / MIST</div>
+          <div style="background:var(--soom-sage); color:var(--soom-cotton); flex:30">30% · SAGE / PINE</div>
+          <div style="background:var(--soom-petal); color:var(--soom-pine); flex:8">8% · PETAL</div>
+          <div style="background:var(--soom-ember); color:var(--soom-cotton); flex:2">2%</div>
+        </div>
+      </div>
+      <div>
+        <div class="label">— Pairing principles</div>
+        <p style="margin-top:24px"><strong style="font-family:var(--serif); font-style:italic; font-weight:400">Always:</strong> Cotton + Sage. Mist + Pine. Petal + Pine.</p>
+        <p style="margin-top:14px"><strong style="font-family:var(--serif); font-style:italic; font-weight:400; color:var(--soom-ember)">Never:</strong> Ember directly on Petal. Sage directly on Mist (insufficient contrast). No pure white.</p>
+        <p style="margin-top:14px"><strong style="font-family:var(--serif); font-style:italic; font-weight:400">Print:</strong> Specify uncoated stock. Soom colours are designed for soft, matte finishes — not gloss.</p>
+        <p style="margin-top:14px"><strong style="font-family:var(--serif); font-style:italic; font-weight:400">Accessibility:</strong> Pine on Cotton meets AAA. Jade on Cotton meets AA Large only — never use for body copy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ TYPOGRAPHY ═══════════════ -->
+<section id="type">
+  <div class="section-num">05 / Typography</div>
+  <div class="wrap">
+    <div class="eyebrow">The voice in print</div>
+    <h2>A serif that<br/><em style="font-style:italic; color:var(--soom-jade)">softens</em>, a sans that <em style="font-style:italic; color:var(--soom-jade)">listens</em>.</h2>
+
+    <!-- Display -->
+    <div class="type-specimen">
+      <div class="type-meta">
+        <div class="type-info">
+          <span class="label">— Primary / Display</span>
+          <h3>Fraunces</h3>
+          <div class="role">Variable serif · SOFT axis</div>
+          <p>Editorial headlines, hero type, treatment names. Always set with SOFT 80–100 for the brand's signature roundness. Use light to regular weights only — never bold.</p>
+          <div class="scale-table">
+            <div><span>Display</span> 88–180px / -2.5% tracking</div>
+            <div><span>H1</span> 64–96px / -2.5%</div>
+            <div><span>H2</span> 40–56px / -2%</div>
+            <div><span>H3</span> 22–28px / -1%</div>
+            <div><span>Lead</span> 22px italic / 0%</div>
+          </div>
+        </div>
+        <div>
+          <div class="specimen-display">Aa<em>Aa</em></div>
+          <div style="margin-top:24px; font-family:var(--serif); font-size:40px; font-weight:300; letter-spacing:-0.02em; line-height:1.1; font-variation-settings:'SOFT' 100">
+            <em style="font-style:italic">"the moment before the moment."</em>
+          </div>
+          <div style="margin-top:16px; font-family:var(--mono); font-size:11px; color:var(--soom-jade); letter-spacing:0.1em">
+            ABCDEFGHIJKLMNOPQRSTUVWXYZ<br/>
+            abcdefghijklmnopqrstuvwxyz · 0123456789
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Body sans -->
+    <div class="type-specimen">
+      <div class="type-meta">
+        <div class="type-info">
+          <span class="label">— Secondary / Body</span>
+          <h3 style="font-style:normal; font-family:var(--sans); font-weight:500">Manrope</h3>
+          <div class="role">Geometric humanist sans</div>
+          <p>Long-form copy, captions, UI labels, patient information. Light (300) for body, Medium (500) for emphasis. Generous line-height (1.55–1.7). Never use Manrope for headlines.</p>
+          <div class="scale-table">
+            <div><span>Body L</span> 18px / 1.7 line-height</div>
+            <div><span>Body</span> 16px / 1.55</div>
+            <div><span>Body S</span> 14px / 1.6</div>
+            <div><span>Caption</span> 12px / 1.5</div>
+          </div>
+        </div>
+        <div>
+          <div style="font-family:var(--sans); font-size:90px; font-weight:300; letter-spacing:-0.02em; color:var(--soom-pine); line-height:1">Aa</div>
+          <p class="specimen-body" style="margin-top:24px">
+            Soom is a fellowship-led dermatology practice in Fitzroy, Melbourne. We see medical, surgical, and considered cosmetic concerns — eczema, acne, rosacea, skin cancer, and the long, slow questions of ageing skin. Every consultation runs for forty-five minutes, because forty-five is what listening costs.
+          </p>
+          <div style="margin-top:24px; font-family:var(--mono); font-size:11px; color:var(--soom-jade); letter-spacing:0.1em">
+            ABCDEFGHIJKLMNOPQRSTUVWXYZ<br/>
+            abcdefghijklmnopqrstuvwxyz · 0123456789
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mono accent -->
+    <div class="type-specimen">
+      <div class="type-meta">
+        <div class="type-info">
+          <span class="label">— Accent / Technical</span>
+          <h3 style="font-family:var(--mono); font-style:normal; font-size:24px">JetBrains Mono</h3>
+          <div class="role">Labels · Numerics · Eyebrows</div>
+          <p>Used only at small sizes for labels, navigation, metadata, prescription numerics, and addresses. Always uppercase with 0.15–0.25em tracking. Never set as body copy.</p>
+        </div>
+        <div>
+          <div style="font-family:var(--mono); font-size:11px; line-height:2.2; letter-spacing:0.18em; text-transform:uppercase; color:var(--soom-jade)">
+            — 01 / FIRST CONSULTATION · 45 MIN<br/>
+            — 02 / 142 GERTRUDE ST FITZROY VIC<br/>
+            — 03 / EST. MMXXVI · MELBOURNE<br/>
+            — 04 / +61 3 9000 0000
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ VOICE ═══════════════ -->
+<section id="voice" class="voice">
+  <div class="section-num">06 / Voice</div>
+  <div class="wrap">
+    <div class="eyebrow">How Soom speaks</div>
+    <h2>We speak the way<br/>a quiet morning <em style="font-style:italic; color:var(--soom-petal)">arrives.</em></h2>
+    <p class="lead" style="margin-top:32px; max-width:60ch">
+      Soom's voice is gentle, evidence-led, and unhurried. We use short sentences. We trust the reader. We never sell — we describe what is, what we'll do, and what it costs. We are a medical practice that refuses medical jargon, and a clinic that refuses cosmetic gloss.
+    </p>
+
+    <!-- Voice principles -->
+    <div style="margin-top:80px; display:grid; grid-template-columns: repeat(4, 1fr); gap:32px">
+      <div>
+        <div class="label">— 01</div>
+        <h3 style="color:var(--soom-cotton); font-style:italic; margin-top:16px">Sensorial</h3>
+        <p style="font-size:14px; line-height:1.6; margin-top:8px; color:rgba(247,244,237,0.7)">Describe what skin feels, looks, and does. Avoid abstract claims and adjective stacks.</p>
+      </div>
+      <div>
+        <div class="label">— 02</div>
+        <h3 style="color:var(--soom-cotton); font-style:italic; margin-top:16px">Unhurried</h3>
+        <p style="font-size:14px; line-height:1.6; margin-top:8px; color:rgba(247,244,237,0.7)">Short sentences. Generous pauses. We never use exclamation marks. We never run sales.</p>
+      </div>
+      <div>
+        <div class="label">— 03</div>
+        <h3 style="color:var(--soom-cotton); font-style:italic; margin-top:16px">Specific</h3>
+        <p style="font-size:14px; line-height:1.6; margin-top:8px; color:rgba(247,244,237,0.7)">Name the molecule. Name the protocol. Name the price. Specifics are the only honesty.</p>
+      </div>
+      <div>
+        <div class="label">— 04</div>
+        <h3 style="color:var(--soom-cotton); font-style:italic; margin-top:16px">Plain</h3>
+        <p style="font-size:14px; line-height:1.6; margin-top:8px; color:rgba(247,244,237,0.7)">Plain English over Latinate medical. Plain claims over hedged ones. Patients are adults.</p>
+      </div>
+    </div>
+
+    <!-- Yes / No examples -->
+    <div class="voice-pairs">
+      <div class="voice-cell yes">
+        <span class="label">YES — write like this</span>
+        <q>A forty-five-minute consultation. We look, we listen, and you leave with a written plan and the cost on the page.</q>
+      </div>
+      <div class="voice-cell no">
+        <span class="label">NO — never like this</span>
+        <q>BOOK NOW for a LIFE-CHANGING dermatology experience! Our experts will TRANSFORM your skin in just one session!!</q>
+      </div>
+      <div class="voice-cell yes">
+        <span class="label">YES</span>
+        <q>Tretinoin, applied at night, builds slowly. Three months before you'll see it. Six before others will.</q>
+      </div>
+      <div class="voice-cell no">
+        <span class="label">NO</span>
+        <q>Our REVOLUTIONARY skincare protocols deliver IMMEDIATE results that will SHOCK you!</q>
+      </div>
+      <div class="voice-cell yes">
+        <span class="label">YES</span>
+        <q>A skin check takes thirty minutes. We map every spot. You leave with photographs and a return date.</q>
+      </div>
+      <div class="voice-cell no">
+        <span class="label">NO</span>
+        <q>Don't let skin cancer ruin your life — book your URGENT screening today before it's too late!</q>
+      </div>
+    </div>
+
+    <!-- Vocabulary -->
+    <div class="voice-vocab">
+      <div>
+        <div class="label">— Words we lean on</div>
+        <div class="vocab-list">
+          <span>consider</span><span>examine</span><span>listen</span><span>arrive</span>
+          <span>plan</span><span>return</span><span>quiet</span><span>tender</span>
+          <span>still</span><span>plain</span><span>begin</span><span>practice</span>
+          <span>protocol</span><span>evidence</span><span>care</span><span>honest</span>
+        </div>
+      </div>
+      <div>
+        <div class="label">— Words we never use</div>
+        <div class="vocab-list no">
+          <span>revolutionary</span><span>game-changing</span><span>flawless</span>
+          <span>perfect skin</span><span>anti-aging</span><span>miracle</span>
+          <span>transform</span><span>shocking</span><span>compete</span><span>luxe</span>
+          <span>immediate</span><span>urgent</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PHOTOGRAPHY ═══════════════ -->
+<section id="photo">
+  <div class="section-num">07 / Image</div>
+  <div class="wrap">
+    <div class="eyebrow">Photography & art direction</div>
+    <h2>Light should feel<br/>like a <em style="font-style:italic; color:var(--soom-jade)">held breath.</em></h2>
+    <p class="lead" style="margin-top:32px">
+      Photography for Soom is quiet, warm, and human. We shoot in natural Melbourne daylight, with a single window as our only studio. Skin is shown unretouched. Compositions favour negative space. Hands and gestures matter as much as faces. No before-and-afters.
+    </p>
+
+    <div class="photo-grid">
+      <div class="photo">
+        <div class="photo-caption">— hands holding<br/>a glass dropper</div>
+      </div>
+      <div class="photo">
+        <div class="photo-caption">— linen, morning</div>
+      </div>
+      <div class="photo">
+        <div class="photo-caption">— bottle in soft<br/>natural light</div>
+      </div>
+      <div class="photo">
+        <div class="photo-caption">— skin, close,<br/>unretouched</div>
+      </div>
+      <div class="photo">
+        <div class="photo-caption">— botanical, drying</div>
+      </div>
+    </div>
+
+    <div class="photo-principles">
+      <div class="photo-principle">
+        <span class="label">— light</span>
+        <h5>Window, never strobe</h5>
+        <p>Soft, directional, warm. Mid-morning or late afternoon only. Melbourne south-facing light is the ideal.</p>
+      </div>
+      <div class="photo-principle">
+        <span class="label">— skin</span>
+        <h5>Unretouched, always</h5>
+        <p>Pores, freckles, fine lines remain. We show real skin or no skin. No before-and-afters, ever.</p>
+      </div>
+      <div class="photo-principle">
+        <span class="label">— composition</span>
+        <h5>70% negative space</h5>
+        <p>Subjects sit in the lower-left or lower-right third. Air above. Editorial, not catalogue.</p>
+      </div>
+      <div class="photo-principle">
+        <span class="label">— colour</span>
+        <h5>Warm, lifted blacks</h5>
+        <p>Slight green-yellow tint. Never cold blue or oversaturated. Match the palette in post.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ APPLICATIONS ═══════════════ -->
+<section id="applications" style="background:var(--soom-cotton)">
+  <div class="section-num">08 / Applications</div>
+  <div class="wrap">
+    <div class="apps-intro">
+      <div>
+        <div class="eyebrow">In the world</div>
+        <h2>The brand,<br/>at every <em style="font-style:italic; color:var(--soom-jade)">touch.</em></h2>
+      </div>
+      <div>
+        <p>From the door on Gertrude Street, to the appointment card in your wallet, to the post a stranger scrolls past at midnight — every Soom surface follows the same five rules: breathe, lean on serif, lead with neutral, anchor with sage, hold with whitespace.</p>
+      </div>
+    </div>
+
+    <!-- BUSINESS CARDS -->
+    <div style="margin-bottom:80px">
+      <div style="display:flex; justify-content:space-between; align-items:end; margin-bottom:32px">
+        <h3 style="font-family:var(--serif); font-size:32px; font-weight:300; font-style:italic">— Business cards</h3>
+        <div class="label">85 × 54 mm · uncoated cotton stock 350gsm</div>
+      </div>
+      <div class="bc-stage">
+        <div class="bcard">
+          <div>
+            <div class="bcard-front-logo">soom</div>
+            <div class="bcard-front-sub">Dermatology · Melbourne</div>
+          </div>
+          <div class="bcard-info">
+            <div>
+              <div class="bcard-name">Dr. Eleanor Ashe</div>
+              <div class="bcard-role">FACD · Founding dermatologist</div>
+            </div>
+            <div class="bcard-contact">
+              eleanor@soom.com.au<br/>
+              +61 3 9000 0000<br/>
+              soom.com.au
+            </div>
+          </div>
+        </div>
+
+        <div class="bcard bcard-back">
+          <div class="bcard-back-mark">soom</div>
+          <div class="bcard-back-content">
+            <div class="bcard-back-tag">a considered<br/>dermatology practice</div>
+            <div class="bcard-back-meta">142 Gertrude St · Fitzroy · VIC 3065</div>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:24px; font-size:13px; max-width:80ch">Cotton 350gsm uncoated · letterpress emboss on logo · pine ink for type · soft-touch matte finish. Front leads with the name and role; reverse uses pine background with 18% opacity wordmark as watermark. FACD credentials always present for fellowship-trained practitioners.</p>
+    </div>
+
+    <!-- SIGNAGE -->
+    <div style="margin-bottom:80px">
+      <div style="display:flex; justify-content:space-between; align-items:end; margin-bottom:32px">
+        <h3 style="font-family:var(--serif); font-size:32px; font-weight:300; font-style:italic">— Signage</h3>
+        <div class="label">142 Gertrude Street · Fitzroy · VIC 3065</div>
+      </div>
+      <div class="sign-stage">
+        <div class="storefront">
+          <div class="storefront-logo">soom</div>
+          <div class="storefront-sub">DERMATOLOGY</div>
+          <div class="storefront-divider"></div>
+          <div class="storefront-tag">a considered practice</div>
+          <div class="storefront-address">142 GERTRUDE ST · FITZROY · MELB</div>
+        </div>
+      </div>
+      <div class="signage-types">
+        <div class="sign-mini window">
+          <div>
+            <div class="sign-mini-logo">soom</div>
+            <div class="sign-mini-label">Sandblasted window</div>
+          </div>
+        </div>
+        <div class="sign-mini brass">
+          <div>
+            <div class="brass-plate">
+              <div class="sign-mini-logo">soom</div>
+            </div>
+            <div class="sign-mini-label">Engraved brass plate</div>
+          </div>
+        </div>
+        <div class="sign-mini awning">
+          <div>
+            <div class="sign-mini-logo">soom</div>
+            <div class="sign-mini-label">Sage canvas awning</div>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:24px; font-size:13px; max-width:80ch">Primary signage: powder-coated aluminium with brushed brass standoff letters in pine, mounted on a sandstone or rendered cotton wall. Secondary: a small engraved brass plate beside the door, etched with practitioner names. Avoid backlit acrylic boxes — they read commercial. The clinic should signal <em style="font-style:italic">apothecary</em>, never <em style="font-style:italic">cosmetic counter</em>.</p>
+    </div>
+
+    <!-- STATIONERY -->
+    <div style="margin-bottom:80px">
+      <div style="display:flex; justify-content:space-between; align-items:end; margin-bottom:32px">
+        <h3 style="font-family:var(--serif); font-size:32px; font-weight:300; font-style:italic">— Stationery suite</h3>
+        <div class="label">Letterhead · Appointment card · Compliments slip</div>
+      </div>
+      <div class="stat-stage">
+        <!-- Letterhead -->
+        <div class="letterhead">
+          <div class="letterhead-top">
+            <div>
+              <div class="letterhead-logo">soom</div>
+              <div class="letterhead-logo-sub">DERMATOLOGY · MELBOURNE</div>
+            </div>
+            <div class="letterhead-meta">
+              142 Gertrude Street<br/>
+              Fitzroy VIC 3065<br/>
+              +61 3 9000 0000<br/>
+              soom.com.au
+            </div>
+          </div>
+          <div class="letterhead-body">
+            <p>14 May 2026</p>
+            <p style="margin-top:24px">Dear Dr. Hartley,</p>
+            <p style="margin-top:16px">Re: <em>Mr. James Carrington</em>, DOB 03.11.1981</p>
+            <p style="margin-top:16px">Thank you for your kind referral. I had the pleasure of seeing James in clinic this morning. On examination, his rosacea is presenting as papulopustular, predominantly across the malar cheeks, with associated ocular involvement that he has not previously raised…</p>
+          </div>
+          <div class="letterhead-foot">
+            <span>Dr. E. Ashe · FACD</span>
+            <span>Page 1 / 1</span>
+          </div>
+        </div>
+
+        <!-- Appointment card -->
+        <div class="appt-card">
+          <div>
+            <div class="appt-eyebrow">— APPOINTMENT</div>
+            <div class="appt-title">An invitation<br/>to <em>arrive.</em></div>
+            <div class="appt-divider"></div>
+          </div>
+          <div>
+            <div class="appt-row"><span>For</span><strong>James Carrington</strong></div>
+            <div class="appt-row"><span>With</span><strong>Dr. Ashe</strong></div>
+            <div class="appt-row"><span>On</span><strong>Tue 28 May · 10:30</strong></div>
+            <div class="appt-row"><span>Duration</span><strong>45 minutes</strong></div>
+            <div class="appt-foot">— Please come ten minutes early. Bring a list of all current medications, and don't worry about being late. We'll be ready when you arrive.</div>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:24px; font-size:13px; max-width:80ch">Letterhead: A4 cotton 120gsm, single-colour pine ink, generous 56mm margins. Appointment card: A6 portrait, pine board, foil-stamped logo in petal. Compliments slip: DL landscape, mist tone, blank below the wordmark. The whole suite reads more like an art gallery than a clinic — and that's exactly the point.</p>
+    </div>
+
+    <!-- TREATMENT MENU -->
+    <div style="margin-bottom:80px">
+      <div style="display:flex; justify-content:space-between; align-items:end; margin-bottom:32px">
+        <h3 style="font-family:var(--serif); font-size:32px; font-weight:300; font-style:italic">— Treatment menu</h3>
+        <div class="label">Patient-facing pricing booklet · A5 saddle-stitched</div>
+      </div>
+      <div class="menu-stage">
+        <!-- Cover -->
+        <div class="menu-page menu-cover">
+          <div>
+            <div class="menu-cover-logo">soom</div>
+            <div class="menu-cover-sub">— DERMATOLOGY MELBOURNE</div>
+          </div>
+          <div>
+            <div class="menu-cover-title">A list of<br/>what we do<br/><em style="font-style:italic">— and what it costs.</em></div>
+          </div>
+          <div class="menu-cover-meta">
+            EDITION ONE · MMXXVI<br/>
+            142 GERTRUDE STREET · FITZROY
+          </div>
+        </div>
+
+        <!-- Inside -->
+        <div class="menu-page menu-list">
+          <h6>— Consultation</h6>
+          <div class="menu-item">
+            <div class="menu-item-name">Initial consultation<em>45 minutes · written plan included</em></div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$320</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">Follow-up consultation<em>20 minutes</em></div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$180</div>
+          </div>
+
+          <h6>— Medical dermatology</h6>
+          <div class="menu-item">
+            <div class="menu-item-name">Total body skin check<em>30 minutes · digital mole mapping</em></div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$280</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">Acne management plan<em>3-month protocol · two reviews</em></div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$580</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">Eczema & rosacea care</div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">from $320</div>
+          </div>
+
+          <h6>— Laser & light</h6>
+          <div class="menu-item">
+            <div class="menu-item-name">Vascular laser (face)<em>per session</em></div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$420</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">Pigment correction (BBL)</div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">from $380</div>
+          </div>
+
+          <h6>— Considered cosmetic</h6>
+          <div class="menu-item">
+            <div class="menu-item-name">Anti-wrinkle consultation<em>treatment cost separate</em></div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$120</div>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:24px; font-size:13px; max-width:80ch">A5 saddle-stitched booklet on cotton stock. Twelve pages. All prices listed plainly — no "from" hedge, no "POA", no asterisks. Where Medicare rebates apply (eg. medical dermatology), they are noted in plain language on a separate inside flap. Refusing to hide pricing is a brand value. We carry the booklet in the consult room and post it on the website.</p>
+    </div>
+
+    <!-- WEBSITE -->
+    <div style="margin-bottom:80px">
+      <div style="display:flex; justify-content:space-between; align-items:end; margin-bottom:32px">
+        <h3 style="font-family:var(--serif); font-size:32px; font-weight:300; font-style:italic">— Website, soom.com.au</h3>
+        <div class="label">Editorial · Slow scroll · Bookings-first</div>
+      </div>
+      <div class="web-stage">
+        <div class="browser">
+          <div class="browser-bar">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+            <div class="browser-url">soom.com.au</div>
+          </div>
+          <div class="web-nav">
+            <div class="web-nav-logo">soom</div>
+            <div class="web-nav-links">
+              <a>PRACTICE</a><a>TREATMENTS</a><a>TEAM</a><a>JOURNAL</a><a>VISIT</a>
+            </div>
+            <div class="web-nav-cta">Book consultation</div>
+          </div>
+          <div class="web-hero">
+            <div class="web-hero-content">
+              <div class="web-hero-eyebrow">— FITZROY · MELBOURNE</div>
+              <div class="web-hero-title">A pause<br/>your skin <em>asks</em><br/>for.</div>
+              <div class="web-hero-sub">— A considered dermatology practice. Fellowship-trained, evidence-led, unhurried.</div>
+              <div class="web-hero-cta">Begin a consultation ⟶</div>
+            </div>
+            <div class="web-hero-image"></div>
+          </div>
+          <div class="web-features">
+            <div class="web-feature">
+              <span class="label">— 01</span>
+              <h5>Medical</h5>
+              <p>Eczema, acne, rosacea, psoriasis. Fellowship-trained, Medicare-rebatable.</p>
+            </div>
+            <div class="web-feature">
+              <span class="label">— 02</span>
+              <h5>Skin checks</h5>
+              <p>Total body screening with digital mole mapping. Photos sent to your portal.</p>
+            </div>
+            <div class="web-feature">
+              <span class="label">— 03</span>
+              <h5>Laser & light</h5>
+              <p>Vascular, pigmentation, resurfacing. Considered protocols, plain pricing.</p>
+            </div>
+            <div class="web-feature">
+              <span class="label">— 04</span>
+              <h5>Cosmetic</h5>
+              <p>Considered, never pushed. We treat ageing as conversation, not correction.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Site map -->
+      <div style="margin-top:32px">
+        <div class="label">— Site architecture</div>
+        <div class="web-sections-grid">
+          <div class="web-sec-pill">— 01 / Practice</div>
+          <div class="web-sec-pill">— 02 / Treatments</div>
+          <div class="web-sec-pill">— 03 / Team & FACD</div>
+          <div class="web-sec-pill">— 04 / Journal</div>
+          <div class="web-sec-pill">— 05 / Visit (location)</div>
+          <div class="web-sec-pill">— 06 / Pricing</div>
+          <div class="web-sec-pill">— 07 / Referrals (GPs)</div>
+          <div class="web-sec-pill">— 08 / Book consultation</div>
+        </div>
+        <p style="margin-top:24px; font-size:13px; max-width:80ch">Eight sections only. No pop-ups. No urgency banners. No before-and-afters. Pricing is its own first-class section. <em style="font-style:italic">Referrals</em> sits in the main navigation — GPs are an audience, and a beautiful PDF download of the referral template lives there. The Journal is editorial — long essays on photoageing, sunscreen formulation, the difference between rosacea and "sensitive skin". Booking flow: three steps maximum.</p>
+      </div>
+    </div>
+
+    <!-- SOCIAL -->
+    <div>
+      <div style="display:flex; justify-content:space-between; align-items:end; margin-bottom:32px">
+        <h3 style="font-family:var(--serif); font-size:32px; font-weight:300; font-style:italic">— Social, @soom.dermatology</h3>
+        <div class="label">Instagram · Threads · Newsletter</div>
+      </div>
+      <div class="social-stage">
+        <div class="post post-1">
+          <div>
+            <div class="post-eyebrow">— JOURNAL · 04.26</div>
+          </div>
+          <div>
+            <div class="post-headline">A skin check is a<br/><em>conversation</em><br/>with a future self.</div>
+          </div>
+          <div class="post-mark">soom · Fitzroy</div>
+        </div>
+        <div class="post post-2">
+          <div class="post-mark-large">soom</div>
+          <div class="post-tag">— a considered<br/>dermatology practice.</div>
+        </div>
+        <div class="post post-3">
+          <div>
+            <div class="post-eyebrow">— ON SUNSCREEN</div>
+          </div>
+          <div>
+            <div class="post-headline">SPF 50,<br/>every day,<br/><em>full stop.</em></div>
+          </div>
+          <div class="post-mark">soom</div>
+        </div>
+      </div>
+      <p style="margin-top:24px; font-size:13px; max-width:80ch">Three post archetypes: <em style="font-style:italic">Journal</em> (pine, full-bleed serif headline pulled from a long-form essay), <em style="font-style:italic">Mark</em> (petal, single wordmark meditation), <em style="font-style:italic">Education</em> (sage, evidence-based one-liner — sunscreen, photoageing, ingredient myths). One post every two days, never more. Captions: 1–3 short sentences. Three hashtags maximum. No before-and-after content, ever — they belong to a different brand of dermatology.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-mark">soom<span>.</span></div>
+        <p style="margin-top:24px; color:rgba(247,244,237,0.6); max-width:30ch; font-size:14px">A considered dermatology practice. Designed and practised in Fitzroy, Melbourne.</p>
+      </div>
+      <div>
+        <h6>— Document</h6>
+        <ul>
+          <li>Brand guidelines</li>
+          <li>Volume I</li>
+          <li>Spring 2026</li>
+        </ul>
+      </div>
+      <div>
+        <h6>— Practice</h6>
+        <ul>
+          <li>hello@soom.com.au</li>
+          <li>+61 3 9000 0000</li>
+          <li>soom.com.au</li>
+        </ul>
+      </div>
+      <div>
+        <h6>— Visit</h6>
+        <ul>
+          <li>142 Gertrude Street</li>
+          <li>Fitzroy VIC 3065</li>
+          <li>Melbourne, Australia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Soom Dermatology — All rights reserved · ABN 00 000 000 000</span>
+      <span>— a quiet thing</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
